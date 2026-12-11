@@ -1,0 +1,6 @@
+,value
+ROC-AUC,0.908
+PR-AUC,0.703
+Precision,0.458
+Recall,0.857
+F1,0.597
